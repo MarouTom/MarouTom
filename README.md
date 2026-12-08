@@ -6,4 +6,4 @@ I’m a PhD student in Computational and Quantitative Biology at EPFL, with a ba
 
 ## Research at EPFL
 
-In the Digital Epidemiology Lab, I use food data, continuous glucose monitors and smartphone-based measurements to advance personalized nutrition research.
+In the [Digital Epidemiology Lab](https://www.digitalepidemiologylab.org/), I use food data, continuous glucose monitors and smartphone-based measurements to advance personalized nutrition research.
